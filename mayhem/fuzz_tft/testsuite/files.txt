@@ -1,0 +1,7 @@
+A8 S0
+A8 S4
+A13 /test.gcode
+A14
+A16 S200
+A17 S60
+A18 S50
