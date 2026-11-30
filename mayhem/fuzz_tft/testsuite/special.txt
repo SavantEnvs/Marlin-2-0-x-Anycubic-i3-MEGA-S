@@ -1,0 +1,4 @@
+A8 S0
+A13 <Special Menu>
+A13 <Auto Tune Hotend PID>
+A13 <Exit>

@@ -1,0 +1,3 @@
+G28
+G1 X10.5 Y-2 F3000 ; move
+M117 Hello

@@ -1,0 +1,9 @@
+project: savantenvs/Marlin-2-0-x-Anycubic-i3-MEGA-S
+target: fuzz_tft
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_tft/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_tft
+    libfuzzer: true
+    timeout: 5
